@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Alvin Visuals | Videographer & Photographer</title>
+  <link rel="icon" type="image/svg+xml" href="favicon-camera.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet">
@@ -332,7 +333,71 @@
       text-transform: uppercase;
       letter-spacing: 0.05em;
     }
+    /* Policies */
+.policies-section {
+  padding: 6rem 5%;
+}
 
+.policies-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.policies-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.policies-intro {
+  color: var(--muted);
+  margin-bottom: 2.5rem;
+  font-weight: 300;
+}
+
+.policy {
+  border-top: 1px solid var(--border);
+}
+
+.policy:last-of-type {
+  border-bottom: 1px solid var(--border);
+}
+
+.policy summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 0;
+  cursor: pointer;
+  list-style: none;              /* hides the default arrow */
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  transition: var(--transition);
+}
+
+.policy summary::-webkit-details-marker { display: none; }
+
+.policy summary::after {
+  content: "+";
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.5rem;
+  color: var(--accent);
+  transition: var(--transition);
+}
+
+.policy[open] summary::after {
+  content: "–";
+}
+
+.policy summary:hover {
+  color: var(--accent);
+}
+
+.policy-body {
+  padding: 0 0 1.5rem;
+  color: var(--muted);
+  font-weight: 300;
+  max-width: 640px;
+}
     /* Contact Section */
     .contact-section {
       padding: 6rem 5%;
@@ -507,6 +572,7 @@
     <nav>
       <a href="#work">Work</a>
       <a href="#about">About</a>
+      <a href="#policies">Policies</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -514,7 +580,7 @@
   <main>
     <section class="hero">
   <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="Photos/hero-poster.jpg">
-    <source src="Videos/Website Clip.mp4" type="video/mp4">
+    <source src="Videos/Volleyball Hype Video v2.mp4" type="video/mp4">
   </video>
   <div class="hero-fade"></div>
 
@@ -641,6 +707,13 @@
           </div>
         </article>
         <article class="grid-item" data-type="Video" data-category="Sports">
+          <video src="Videos/Volleyball Hype Video v2.mp4#t=27.7" muted playsinline preload="metadata"></video>
+          <div class="item-overlay">
+            <span class="item-category">Sports</span>
+            <h3 class="item-title">2026 Volleyball Runout</h3>
+          </div>
+        </article>
+        <article class="grid-item" data-type="Video" data-category="Sports">
           <video src="Videos/Willamson Goal Reel.mp4#t=4.2" muted playsinline preload="metadata"></video>
           <div class="item-overlay">
             <span class="item-category">Sports</span>
@@ -716,7 +789,60 @@ Let's create something real.
            </div>  
       </div>   
     </section>
+    <section class="policies-section" id="policies">
+  <div class="policies-container">
+    <h2>Policies</h2>
+    <p class="policies-intro">Important Info before booking:</p>
 
+    <details class="policy">
+      <summary>Booking &amp; Deposits</summary>
+      <div class="policy-body">
+        <p>A booking is confirmed once we've agreed on the date, scope and price. A deposit of 30% is required to hold your date.</p>
+      </div>
+    </details>
+
+    <details class="policy">
+      <summary>Rescheduling &amp; Cancellation</summary>
+      <div class="policy-body">
+        <p>Please give at least 24 hours notice to reschedule or cancel. Late cancellations may forfeit the initial deposit.</p>
+      </div>
+    </details>
+    <details class="policy">
+      <summary>Late Policy</summary>
+      <div class="policy-body">
+        <p>Sessions will be cancelled if you are more than 30 minutes late. Session time will not be extended to accommodate for lateness. A 10 minute grace period will be given. A $20 fee will be charged for every 10 minutes late.</p>
+      </div>
+    </details>
+
+    <details class="policy">
+      <summary>Payment</summary>
+      <div class="policy-body">
+        <p>The remaining balance is due after the shoot. Accepted methods are Zelle, Cashapp, and Apple pay. You will not recive any photos or footage until full payment is recived.</p>
+      </div>
+    </details>
+
+    <details class="policy">
+      <summary>Delivery &amp; Turnaround</summary>
+      <div class="policy-body">
+        <p>Photos are delivered within 5 days and videos within 10 days through a google drive link after full payment has been recived. Raws are given upon request. Express edits can be requested for a fee.</p>
+      </div>
+    </details>
+
+    <details class="policy">
+      <summary>Usage &amp; Licensing</summary>
+      <div class="policy-body">
+        <p>All videos and photos taken are property of the business and may be used for promotional purposes. We will accommodate if you wish to remain anonymous.</p>
+      </div>
+    </details>
+
+    <details class="policy">
+      <summary>Weather &amp; Outdoor Shoots</summary>
+      <div class="policy-body">
+        <p>If weather makes an outdoor shoot unsafe or unworkable, we'll reschedule at no extra charge.</p>
+      </div>
+    </details>
+  </div>
+</section>
     <section class="contact-section" id="contact">
       <h2>Let's create together.</h2>
             <p>Available for sports videography and photography along with portraits</p>
